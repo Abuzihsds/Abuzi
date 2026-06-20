@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #faf7ed;
+  --color-gold-100: #f3e9cf;
+  --color-gold-200: #e7cf9d;
+  --color-gold-300: #dbb367;
+  --color-gold-400: #cf9537;
+  --color-gold-500: #b97d21;
+  --color-gold-600: #976017;
+  --color-gold-700: #744312;
+  --color-gold-800: #552d0d;
+
+  --color-navy-50: #f0f4f8;
+  --color-navy-100: #dbe4ef;
+  --color-navy-200: #bdcedf;
+  --color-navy-300: #90adcc;
+  --color-navy-400: #5e8bb7;
+  --color-navy-500: #1b3a60; /* Core Luxury Trust Navy */
+  --color-navy-600: #152d4b;
+  --color-navy-700: #102137;
+  --color-navy-800: #0a1422;
+  --color-navy-900: #040910;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-navy-900);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-400);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-500);
+}
+
+/* Custom fade classes */
+.fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom print media styles for flawless raw styling */
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+    font-size: 12pt;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-break-after {
+    page-break-after: always;
+  }
+  .print-card {
+    border: 1px solid #ddd !important;
+    box-shadow: none !important;
+    background: white !important;
+    page-break-inside: avoid;
+  }
+}

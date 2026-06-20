@@ -1,0 +1,6 @@
+{
+  "name": "Abuzi Emotional Insight AI",
+  "description": "Premium emotional intelligence assessment, facial emotional analysis, and hypnotherapy assistant platform to help coaches, trainers, and hypnotherapists perform emotional exploration.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
